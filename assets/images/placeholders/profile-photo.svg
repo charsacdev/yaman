@@ -1,0 +1,7 @@
+<svg width="600" height="750" viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="750" fill="#f7f6f4"/>
+  <rect width="600" height="750" fill="none" stroke="#e6e4e0" stroke-width="2"/>
+  <circle cx="300" cy="280" r="90" fill="none" stroke="#c9c5bc" stroke-width="3"/>
+  <path d="M160 560c0-90 62-155 140-155s140 65 140 155" fill="none" stroke="#c9c5bc" stroke-width="3"/>
+  <text x="300" y="680" font-family="Inter, sans-serif" font-size="18" fill="#918d84" text-anchor="middle">Can Yaman — profile photo goes here</text>
+</svg>
